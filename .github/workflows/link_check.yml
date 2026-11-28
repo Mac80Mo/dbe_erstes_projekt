@@ -1,5 +1,5 @@
 name: Link-Checker
-on: [push, pull_request, workflow_dispatch]
+on: [push, pull_request]
 jobs:
   links:
     runs-on: ubuntu-latest
