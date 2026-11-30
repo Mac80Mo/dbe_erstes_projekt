@@ -20,3 +20,4 @@ Nach den Grundlagen von **Git**, erstelle ich hier ein kleines Übungs-Projekt.
 - **GitHub Issues** (zusätzlich, nicht gefordert): Aufgaben und Ideen
 - **Tag** (zusätzlich, nicht gefordert): Version 1.0
 - **GitHub Actions** Link-Checker
+- **Continuous Deployment** mac80mo.github.io/dbe_erstes_projekt/
